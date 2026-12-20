@@ -61,7 +61,7 @@ export default function AdminDashboard() {
                 const st = getStatus(s);
                 return (
                   <tr key={s.id} className="border-b border-line last:border-0">
-                    <td className="p-3"><b>{s.nama}</b>{s.isDummy && <span className="ml-2 text-xs text-ink-soft">(dummy)</span>}<div className="text-ink-soft">{s.penyelenggara}</div></td>
+                    <td className="p-3"><b>{s.nama}</b><div className="text-ink-soft">{s.penyelenggara}</div></td>
                     <td className="p-3">{s.jenjang.join(', ')}</td>
                     <td className="p-3">{formatDate(s.tanggalTutup)}</td>
                     <td className="p-3"><Badge cls={st.cls} icon={st.icon}>{st.label}</Badge></td>
